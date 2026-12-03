@@ -1,0 +1,10 @@
+{
+  "description": "Platform laundry terpadu untuk pelanggan, mitra, kurir, dan admin guna memesan, mengelola, melacak, serta memantau layanan laundry.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
